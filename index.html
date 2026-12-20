@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download Simulation</title>
+  <link rel="stylesheet" href="LB.css" />
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="logo" aria-hidden="true"></div>
+      <div>
+        <h1>Download Simulation</h1>
+        <p class="sub">Glassmorphism • HTML + CSS + JS</p>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn" class="btn">Start Download</button>
+      <button id="resetBtn" class="reset">Reset</button>
+    </div>
+
+    <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100">
+      <div class="fill"></div>
+    </div>
+
+    <div class="readout">
+      <div class="status">Download</div>
+      <div class="percent">0%</div>
+    </div>
+
+    <div class="done">✔ Download completed</div>
+  </div>
+
+  <script src="LB.js"></script>
+</body>
+</html>
